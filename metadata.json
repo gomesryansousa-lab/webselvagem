@@ -1,0 +1,6 @@
+{
+  "name": "Dieta Selvagem",
+  "description": "Plataforma digital de alimentação natural, vitalidade masculina, jornada de 30 dias, 120 receitas naturais e Mentor Selvagem IA.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

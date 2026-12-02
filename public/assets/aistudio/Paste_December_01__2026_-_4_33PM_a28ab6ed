@@ -1,0 +1,1099 @@
+Atue como um engenheiro de software full-stack sênior, especialista em UX/UI, desenvolvimento de aplicativos premium, inteligência artificial multimodal, gamificação e plataformas digitais de alimentação e bem-estar.
+
+Desenvolva um web aplicativo completo, funcional, responsivo, moderno e instalável como PWA chamado:
+
+# DIETA SELVAGEM
+
+**Slogan: Alimente sua força. Desperte seu instinto.**
+
+O projeto será uma plataforma digital comercial de alimentação natural, organização alimentar, atividade física, energia, foco, desempenho e vitalidade masculina.
+
+O público principal será composto por homens adultos brasileiros que desejam melhorar seus hábitos de maneira prática e econômica.
+
+O aplicativo deverá transmitir a sensação de um ecossistema premium, e não de um e-book transformado em site.
+
+# 1. IDENTIDADE VISUAL
+
+Reproduza fielmente a identidade visual das imagens de referência anexadas.
+
+O design deverá ser masculino, sofisticado, natural, rústico, moderno e minimalista.
+
+Paleta obrigatória:
+
+- Fundo principal: #101310
+- Fundo dos containers: #141E16
+- Fundo dos cards: #253328
+- Bordas: #465346
+- Dourado principal: #D6B87A
+- Dourado secundário: #C6A568
+- Branco principal: #F5F5F0
+- Texto secundário: #BFC5BE
+
+Utilize fontes modernas como Inter, com títulos fortes e destacados.
+
+Utilize fotografias realistas de alimentos, ingredientes naturais, florestas, montanhas, mesas de madeira, atividade física e natureza.
+
+Não utilize ilustrações infantis, emojis em excesso, imagens genéricas sem relação com o conteúdo ou cores extravagantes.
+
+As imagens devem ser originais ou licenciadas para uso comercial, sem marcas-d'água.
+
+Adicione sombras discretas, bordas arredondadas, animações suaves e excelente contraste.
+
+Priorize absolutamente a experiência mobile.
+
+# 2. TECNOLOGIAS
+
+Utilize:
+
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Supabase Authentication.
+- Supabase PostgreSQL.
+- Supabase Storage privado.
+- Backend seguro por funções server-side.
+- API multimodal do Google Gemini.
+- Vercel para hospedagem.
+- GitHub para versionamento.
+- Cakto para checkout e pagamentos.
+
+O projeto deverá possuir arquitetura modular, componentes reutilizáveis, código organizado, tipagem adequada e documentação de configuração.
+
+Implemente PWA, permitindo adicionar o aplicativo à tela inicial do celular.
+
+# 3. PLANOS DE ACESSO
+
+O aplicativo deverá possuir dois planos comerciais.
+
+**PLANO ESSENCIAL — R$27,90**
+
+Inclui:
+
+- Web App Dieta Selvagem.
+- Guia Definitivo de Alimentação Natural.
+- Jornada completa de 30 dias.
+- 120 receitas naturais.
+- Lista de compras inteligente.
+- Controle de hidratação.
+- Acompanhamento de progresso.
+- Desafios diários.
+- Gamificação.
+- Certificado de conclusão.
+- Cinco interações de cortesia com o Mentor Selvagem IA.
+
+**PLANO PLUS — R$49,90**
+
+Inclui tudo do Essencial, mais:
+
+- Os 10 Pós Selvagens.
+- Código da Vitalidade Masculina.
+- Biblioteca de vitaminas e minerais.
+- Elixires Ancestrais.
+- Treinamento Selvagem.
+- Mentor Selvagem IA durante 30 dias.
+- Até 90 interações com inteligência artificial.
+- Análise de fotografias de refeições.
+- Relatórios semanais de hábitos.
+
+Os compradores do Essencial poderão adquirir módulos adicionais separadamente.
+
+Order bumps configuráveis:
+
+- Os 10 Pós Selvagens: R$9,90.
+- Elixires Ancestrais: R$9,90.
+- Treinamento Selvagem: R$12,90.
+
+O Código da Vitalidade Masculina será um diferencial adicional do plano Plus.
+
+Todos os preços, limites e permissões deverão ser configuráveis no painel administrativo.
+
+Não permita cobranças duplicadas por funcionalidades já adquiridas.
+
+# 4. AUTENTICAÇÃO E LIBERAÇÃO DE ACESSO
+
+Crie uma tela de login premium com fotografia de alimentos naturais, título dourado e fundo verde escuro.
+
+Implemente:
+
+- Login por e-mail e senha.
+- Recuperação de senha.
+- Verificação de e-mail.
+- Acesso por link seguro, quando disponível.
+- Sessões persistentes e seguras.
+- Cadastro associado ao e-mail utilizado na compra.
+
+A liberação de acesso deverá ocorrer somente após confirmação real de pagamento.
+
+Prepare a integração com webhooks oficiais da Cakto.
+
+Valide a autenticidade dos webhooks, registre os eventos e garanta idempotência para impedir duplicidade de processamento.
+
+Implemente permissões por produto adquirido.
+
+O comprador do Essencial não poderá acessar conteúdos Plus apenas modificando o frontend.
+
+Valide todas as permissões no servidor e no banco de dados.
+
+Implemente tratamento de compras aprovadas, reembolsos, cancelamentos e chargebacks.
+
+# 5. ONBOARDING
+
+Ao acessar o aplicativo pela primeira vez, o usuário deverá realizar uma breve apresentação guiada.
+
+Tela 1:
+
+Bem-vindo à Dieta Selvagem.
+
+Apresente a proposta de construir hábitos alimentares naturais, equilibrados e acessíveis.
+
+Tela 2:
+
+Qual é seu principal objetivo?
+
+- Melhorar minha alimentação.
+- Energia e disposição.
+- Organização da rotina.
+- Força e desempenho físico.
+- Vitalidade masculina.
+
+Tela 3:
+
+Qual é sua disponibilidade para preparar refeições?
+
+Tela 4:
+
+Apresente os módulos adquiridos, a sequência recomendada e o funcionamento dos 30 dias.
+
+Tela 5:
+
+Explique que o aplicativo oferece conteúdo educativo e não realiza diagnóstico, tratamento ou prescrição nutricional individualizada.
+
+Botão final:
+
+INICIAR MINHA JORNADA
+
+Não solicite informações médicas ou sexuais desnecessárias.
+
+# 6. DASHBOARD PRINCIPAL
+
+Crie uma interface visual premium contendo:
+
+- Saudação personalizada.
+- Nome do usuário.
+- Plano adquirido.
+- Dia atual da jornada.
+- Barra de progresso dos 30 dias.
+- Dias concluídos.
+- Sequência de dias ativos.
+- Card com fotografia da refeição ou tema do dia.
+- Botão Continuar minha jornada.
+- Atalho para o Guia Definitivo.
+- Atalho para as receitas.
+- Atalho para a lista de compras.
+- Controle de hidratação.
+- Desafio diário.
+- Mentor Selvagem IA.
+- Módulos disponíveis.
+- Conquistas recentes.
+
+Adicione navegação inferior fixa com:
+
+- Início.
+- Jornada.
+- Módulos.
+- Mentor IA.
+- Perfil.
+
+Mantenha a interface rápida, organizada e sem excesso de informações.
+
+# 7. TRILHA DE APRENDIZADO E ORDEM DOS MÓDULOS
+
+Crie um sistema de progressão guiada para que o usuário saiba exatamente o que estudar e fazer em cada etapa.
+
+Ordem recomendada:
+
+1. Guia Definitivo.
+2. Jornada de 30 dias.
+3. Os 10 Pós Selvagens.
+4. Código da Vitalidade Masculina.
+5. Elixires Ancestrais.
+6. Treinamento Selvagem.
+7. Consolidação dos hábitos.
+8. Certificado.
+
+O Guia Definitivo deverá ser apresentado antes do início da jornada.
+
+Os módulos deverão possuir aulas, barra de progresso, checklist de leitura e botão Concluir conteúdo.
+
+Crie recomendações de próximos passos de acordo com os módulos efetivamente adquiridos.
+
+Dentro da jornada, apresente conteúdos complementares dos pós, nutrientes, bebidas e exercícios quando forem relevantes para o tema do dia.
+
+Os módulos devem continuar separados, mas conectados entre si.
+
+Não obrigue o usuário a comprar suplementos, adquirir módulos extras, consumir ingredientes específicos ou concluir atividades físicas para progredir.
+
+Permita pular atividades inadequadas à rotina ou condição pessoal do usuário, registrando a escolha sem penalização.
+
+O bloqueio de progresso deverá servir à organização pedagógica, nunca impedir acesso a informações de segurança ou conteúdos já comprados.
+
+# 8. GUIA DEFINITIVO DIETA SELVAGEM
+
+Desenvolva um módulo introdutório completo, organizado em capítulos interativos.
+
+Capítulo 1 — De volta às origens
+
+Explique os fundamentos de uma alimentação baseada principalmente em alimentos in natura e minimamente processados.
+
+Capítulo 2 — O combustível do corpo
+
+Explique proteínas, carboidratos, gorduras, fibras, vitaminas e minerais.
+
+Capítulo 3 — Energia e disposição
+
+Explique a importância da alimentação regular, hidratação, sono e organização da rotina.
+
+Capítulo 4 — Alimentação e desempenho físico
+
+Explique a função dos nutrientes na atividade física e recuperação muscular.
+
+Capítulo 5 — Saúde hormonal masculina
+
+Explique de forma educativa o que é testosterona, suas funções, os fatores associados à saúde hormonal e os limites das intervenções alimentares.
+
+Não prometa aumentar testosterona por meio de alimentos específicos.
+
+Capítulo 6 — Alimentação econômica
+
+Ensine planejamento semanal, aproveitamento de alimentos, compras inteligentes e substituições acessíveis.
+
+Capítulo 7 — Sono e recuperação
+
+Explique a importância do descanso e dos hábitos de sono.
+
+Capítulo 8 — Preparação para os 30 dias
+
+Apresente organização da cozinha, lista de compras inicial e funcionamento da jornada.
+
+Cada capítulo deverá possuir fotografia correspondente, textos objetivos, exemplos práticos, principais aprendizados e botão Concluir capítulo.
+
+# 9. JORNADA DEFINITIVA DE 30 DIAS
+
+Desenvolva 30 dias completos, com conteúdos e receitas reais, distintos e detalhados.
+
+Não utilize placeholders ou textos repetitivos.
+
+Divida a jornada em cinco fases.
+
+**FASE 1 — DE VOLTA ÀS ORIGENS**
+
+Dias 1 a 7:
+
+1. Organizando sua alimentação.
+2. Conhecendo os alimentos naturais.
+3. Construindo refeições equilibradas.
+4. Aprendendo a se hidratar.
+5. Reduzindo ultraprocessados.
+6. Planejando suas compras.
+7. Revisando a primeira semana.
+
+**FASE 2 — COMBUSTÍVEL NATURAL**
+
+Dias 8 a 14:
+
+8. Alimentação para uma rotina ativa.
+9. Conhecendo os carboidratos.
+10. A importância das proteínas.
+11. Gorduras e saúde.
+12. Fibras e variedade alimentar.
+13. Praticidade na cozinha.
+14. Revisão de hábitos.
+
+**FASE 3 — FORÇA ANCESTRAL**
+
+Dias 15 a 21:
+
+15. Movimento e alimentação.
+16. Refeições relacionadas ao treino.
+17. Recuperação muscular.
+18. Organização dos horários.
+19. Conhecendo vitaminas e minerais.
+20. Descanso e qualidade do sono.
+21. Revisão da evolução.
+
+**FASE 4 — VITALIDADE SELVAGEM**
+
+Dias 22 a 28:
+
+22. Alimentação e saúde masculina.
+23. Nutrientes e função hormonal normal.
+24. Ingredientes naturais e suas evidências.
+25. Bebidas e receitas práticas.
+26. Equilíbrio e consistência.
+27. Estratégias para evitar desperdício.
+28. Revisão geral da jornada.
+
+**FASE 5 — INSTINTO PERMANENTE**
+
+Dias 29 e 30:
+
+29. Construindo uma rotina sustentável.
+30. Conclusão e planejamento dos próximos dias.
+
+Cada dia deverá possuir:
+
+- Título exclusivo.
+- Fotografia correspondente.
+- Mensagem motivacional.
+- Conteúdo educativo.
+- Sugestão de café da manhã.
+- Sugestão de almoço.
+- Sugestão de lanche.
+- Sugestão de jantar.
+- Ingredientes.
+- Quantidades culinárias.
+- Modo de preparo.
+- Tempo de preparação.
+- Rendimento.
+- Substituições econômicas.
+- Desafio diário.
+- Registro de hidratação.
+- Checklist de conclusão.
+- Campo opcional de anotações.
+- Botão Concluir meu dia.
+
+Não apresente cardápios como prescrições nutricionais individualizadas.
+
+Utilize exemplos de refeições flexíveis, com alternativas de ingredientes.
+
+# 10. BIBLIOTECA DE 120 RECEITAS NATURAIS
+
+Crie uma biblioteca completa contendo exatamente 120 receitas distintas.
+
+Distribuição:
+
+- 30 receitas de café da manhã.
+- 30 receitas de almoço.
+- 30 receitas de lanche.
+- 30 receitas de jantar.
+
+Essas receitas deverão corresponder às refeições sugeridas na jornada de 30 dias.
+
+Priorize ingredientes acessíveis no Brasil, como arroz, feijão, ovos, carnes, frutas, verduras, legumes, aveia, batatas e sementes.
+
+Cada receita deverá apresentar:
+
+- Fotografia correspondente.
+- Nome.
+- Categoria.
+- Ingredientes e quantidades culinárias.
+- Modo de preparo passo a passo.
+- Tempo de preparo.
+- Rendimento.
+- Estimativa nutricional baseada em fonte confiável, quando disponível.
+- Possíveis alergênicos.
+- Substituições econômicas.
+- Botão Favoritar.
+- Botão Adicionar à lista de compras.
+
+Implemente pesquisa e filtros por:
+
+- Categoria.
+- Tempo de preparo.
+- Ingredientes.
+- Receitas econômicas.
+- Receitas rápidas.
+- Receitas com maior teor de proteínas.
+
+Não invente valores nutricionais exatos. Quando forem estimativas, identifique-os como tal.
+
+# 11. LISTA DE COMPRAS INTELIGENTE
+
+Crie listas semanais baseadas nas receitas selecionadas.
+
+Organize automaticamente os ingredientes nas categorias:
+
+- Carnes.
+- Ovos.
+- Frutas.
+- Verduras.
+- Legumes.
+- Grãos e cereais.
+- Sementes e castanhas.
+- Temperos.
+- Outros ingredientes.
+
+Permita:
+
+- Marcar itens comprados.
+- Adicionar ingredientes.
+- Remover ingredientes.
+- Alterar quantidades.
+- Combinar listas de várias receitas.
+- Consultar substituições econômicas.
+- Compartilhar a lista.
+- Salvar listas anteriores.
+
+Priorize alimentos comuns de supermercado.
+
+Nenhum suplemento deverá ser inserido automaticamente na lista obrigatória de compras.
+
+# 12. CONTROLE DE HIDRATAÇÃO
+
+Crie uma tela interativa com:
+
+- Registro de água consumida.
+- Botões de 200ml, 300ml e 500ml.
+- Campo para quantidade personalizada.
+- Indicador visual de progresso.
+- Histórico diário.
+- Meta ajustável pelo usuário.
+- Lembretes opcionais.
+
+Não imponha metas universais de hidratação nem incentive consumo excessivo de água.
+
+# 13. MÓDULO OS 10 PÓS SELVAGENS
+
+Crie uma biblioteca premium com dez ingredientes naturais.
+
+Inclua:
+
+1. Maca peruana em pó.
+2. Guaraná em pó.
+3. Beterraba em pó.
+4. Ginseng em pó.
+5. Cacau 100% em pó.
+6. Matcha em pó.
+7. Gengibre em pó.
+8. Farinha de semente de abóbora.
+9. Proteína de soja em pó.
+10. Aveia em pó.
+
+Cada ingrediente deverá possuir uma página individual contendo:
+
+- Fotografia realista.
+- Nome.
+- Origem.
+- O que é.
+- Propriedades nutricionais.
+- Benefícios potenciais sustentados por evidências.
+- Nível de evidência científica.
+- Diferença entre uso tradicional e benefícios comprovados.
+- Formas culinárias de utilização, quando apropriado.
+- Receitas compatíveis.
+- Cuidados.
+- Contraindicações.
+- Interações medicamentosas relevantes.
+- Fontes científicas verificáveis.
+- Botão ONDE COMPRAR.
+
+Não invente efeitos de aumento hormonal.
+
+Não recomende consumir todos os pós simultaneamente.
+
+Destaque os ingredientes com cafeína e explique os riscos de combinar estimulantes.
+
+Não apresente doses terapêuticas individualizadas.
+
+Para ingredientes cuja comercialização ou utilização dependa de regras regulatórias específicas, mantenha os botões de compra desativados até que sejam verificados.
+
+# 14. CÓDIGO DA VITALIDADE MASCULINA
+
+Crie um módulo exclusivo do plano Plus, dedicado à educação sobre nutrientes, saúde masculina e hábitos relacionados à função hormonal normal.
+
+Crie conteúdos individuais para:
+
+- Zinco.
+- Vitamina D3.
+- Vitamina K2.
+- Magnésio.
+- Vitamina B6.
+- Vitamina B12.
+- Vitamina B9.
+- Selênio.
+- Vitamina C.
+- Vitamina E.
+- Vitamina A.
+- Iodo.
+- Ômega 3.
+
+Diferencie corretamente vitaminas, minerais e ácidos graxos.
+
+Para cada nutriente, apresente:
+
+- Imagem correspondente.
+- O que é.
+- Função no organismo.
+- Importância nutricional.
+- Relação com energia, músculos, metabolismo ou saúde masculina, quando sustentada por evidências.
+- Principais fontes alimentares.
+- Exemplos de refeições que fornecem o nutriente.
+- Diferença entre ingestão adequada e suplementação.
+- Informações educativas sobre deficiência.
+- Riscos do consumo excessivo.
+- Interações medicamentosas relevantes.
+- Referências científicas verificáveis.
+- Botão ONDE COMPRAR.
+
+Explique que a correção de deficiências pode ser importante para a saúde, mas que suplementar um nutriente sem deficiência não significa elevar testosterona ou melhorar automaticamente a libido.
+
+Não apresente protocolos de megadoses, combinações obrigatórias de suplementos ou tratamentos hormonais.
+
+Destaque cuidados específicos, como interações da vitamina K com determinados anticoagulantes, riscos de excesso de vitamina D, zinco e selênio, e cuidados relacionados à função renal.
+
+Adicione capítulos complementares:
+
+- Como a testosterona funciona.
+- Alimentação e saúde hormonal.
+- Sono e recuperação.
+- Exercícios e saúde masculina.
+- Estresse e hábitos.
+- Quando procurar avaliação profissional.
+
+# 15. ELIXIRES ANCESTRAIS
+
+Crie uma biblioteca com 30 receitas adicionais de bebidas naturais.
+
+Organize nas categorias:
+
+- Vitaminas de frutas.
+- Shakes nutritivos.
+- Bebidas sem cafeína.
+- Bebidas para acompanhar a rotina de treino.
+- Bebidas econômicas.
+- Bebidas rápidas.
+
+Cada receita deverá possuir:
+
+- Fotografia correspondente.
+- Ingredientes.
+- Quantidades culinárias.
+- Modo de preparo.
+- Rendimento.
+- Tempo de preparo.
+- Perfil nutricional educativo.
+- Substituições.
+- Alergênicos e cuidados.
+- Identificação de ingredientes com cafeína.
+
+Não apresente bebidas como tratamentos para doenças ou fórmulas de aumento de testosterona.
+
+Inclua links internos para as páginas educativas dos ingredientes utilizados.
+
+# 16. TREINAMENTO SELVAGEM
+
+Crie um módulo de atividade física educativa, organizado por nível.
+
+Níveis:
+
+- Iniciante.
+- Intermediário.
+
+Categorias:
+
+- Exercícios em casa.
+- Exercícios com peso corporal.
+- Caminhada.
+- Mobilidade.
+- Alongamentos.
+- Fortalecimento.
+- Recuperação e descanso.
+
+Cada exercício deverá possuir:
+
+- Nome.
+- Imagem ou demonstração ilustrativa.
+- Explicação da execução.
+- Grupos musculares trabalhados.
+- Sugestões gerais de intensidade.
+- Adaptações para iniciantes.
+- Erros comuns.
+- Cuidados de segurança.
+
+Crie uma trilha opcional de 30 dias com alternância entre movimento, fortalecimento e descanso.
+
+Não prescreva treinamento intenso obrigatório.
+
+Permita interromper, adaptar ou pular exercícios.
+
+Oriente o usuário a procurar avaliação profissional quando houver lesões, doenças, limitações relevantes ou sintomas durante a atividade.
+
+O módulo deverá ser revisado por profissional de educação física antes da publicação.
+
+# 17. EMPÓRIO SELVAGEM E LINKS DE AFILIADOS
+
+Crie uma seção comercial complementar denominada EMPÓRIO SELVAGEM.
+
+Ela deverá reunir os ingredientes naturais, pós, vitaminas e minerais apresentados nos módulos.
+
+Reproduza fielmente a imagem de referência anexada.
+
+Cada card deverá possuir:
+
+- Fotografia quadrada do ingrediente à esquerda.
+- Nome em negrito.
+- Descrição curta.
+- Informação de embalagem, quando verificada.
+- Botão dourado ONDE COMPRAR.
+- Ícone de link externo.
+- Divisória discreta entre os produtos.
+
+O botão ONDE COMPRAR deverá abrir o endereço externo cadastrado pelo administrador.
+
+Prepare integração com links de afiliado de plataformas comerciais, quando permitidos pelos respectivos programas.
+
+Crie também uma versão pública do Empório, em rota independente, para programas que não permitem links de afiliado dentro de conteúdo pago.
+
+Cada produto deverá possuir os seguintes campos no banco de dados:
+
+- ID.
+- Nome.
+- Categoria.
+- Descrição.
+- Imagem.
+- Embalagem.
+- Fabricante ou vendedor.
+- Plataforma.
+- Link de afiliado.
+- Link alternativo.
+- Situação ativa ou inativa.
+- Data da última verificação.
+- Observações de segurança.
+
+Nunca invente links ou produtos comerciais.
+
+Se nenhum link estiver cadastrado, exiba a mensagem Link indisponível no momento.
+
+Permita que o administrador altere todos os links sem modificar o código.
+
+Identifique claramente os links como afiliados e informe que a plataforma poderá receber uma comissão.
+
+As recomendações educativas devem ser independentes das comissões comerciais.
+
+Apresente fontes alimentares acessíveis como alternativa à suplementação.
+
+Não condicione o funcionamento do aplicativo ou a conclusão da jornada à compra desses produtos.
+
+# 18. MENTOR SELVAGEM IA
+
+Implemente uma inteligência artificial multimodal integrada ao aplicativo utilizando a API do Google Gemini ou outro provedor compatível.
+
+Nome do assistente:
+
+MENTOR SELVAGEM IA
+
+Personalidade:
+
+- Masculina na comunicação da marca.
+- Amigável.
+- Motivadora.
+- Objetiva.
+- Educativa.
+- Respeitosa.
+- Sem julgamentos.
+
+Identifique claramente o assistente como inteligência artificial, não como nutricionista, médico ou personal trainer humano.
+
+Crie uma interface de chat semelhante aos aplicativos modernos de mensagens.
+
+Permita:
+
+- Enviar mensagens de texto.
+- Enviar fotografias.
+- Fotografar refeições pela câmera.
+- Consultar o histórico.
+- Iniciar nova conversa.
+- Acessar receitas recomendadas.
+- Receber sugestões relacionadas à jornada.
+
+A IA deverá conhecer os conteúdos autorizados do aplicativo, incluindo:
+
+- Guia Definitivo.
+- Jornada de 30 dias.
+- Biblioteca de receitas.
+- Pós naturais.
+- Vitaminas e minerais.
+- Elixires.
+- Atividades físicas.
+- Progresso registrado.
+
+Utilize recuperação de conhecimento a partir da base de conteúdo revisada do aplicativo.
+
+A IA não deverá inventar informações quando não encontrar uma resposta confiável.
+
+Respeite as permissões do plano e não revele módulos não adquiridos.
+
+# 19. ANÁLISE DE FOTOS DAS REFEIÇÕES
+
+O usuário poderá fotografar seu café da manhã, almoço, lanche ou jantar.
+
+A IA deverá analisar a fotografia e identificar alimentos visualmente reconhecíveis.
+
+Exemplo de resposta:
+
+Pela imagem, seu prato parece conter arroz, feijão, carne e vegetais. Essa combinação reúne fontes de carboidratos, proteínas e fibras. Se desejar, informe os ingredientes e as quantidades para que eu possa explicar melhor a composição da refeição.
+
+Organize o feedback em:
+
+- Alimentos possivelmente identificados.
+- Grupos alimentares presentes.
+- Aspectos positivos.
+- Sugestões gerais.
+- Pergunta complementar, quando necessária.
+
+A análise deverá considerar incertezas relacionadas à fotografia.
+
+Não identifique com certeza ingredientes invisíveis.
+
+Não estime calorias exatas, deficiências nutricionais, alterações hormonais, testosterona ou doenças por imagem.
+
+Quando o usuário fornecer quantidades e ingredientes, permita estimativas nutricionais aproximadas baseadas em dados confiáveis.
+
+A IA poderá sugerir receitas da própria biblioteca e substituições econômicas, respeitando as informações fornecidas.
+
+# 20. ACOMPANHAMENTO CONTEXTUAL POR IA
+
+O assistente deverá conhecer, mediante autorização do usuário:
+
+- Dia atual da jornada.
+- Dias concluídos.
+- Receitas favoritas.
+- Objetivos gerais.
+- Preferências alimentares.
+- Atividades registradas.
+- Histórico de conversas.
+- Módulos adquiridos.
+
+Exemplo:
+
+Hoje você está no dia 8 da Dieta Selvagem. O tema desta etapa é alimentação para uma rotina ativa. Quer conhecer uma receita rápida da biblioteca?
+
+Crie relatórios semanais utilizando somente informações efetivamente registradas.
+
+Os relatórios poderão incluir:
+
+- Dias concluídos.
+- Receitas consultadas.
+- Refeições registradas.
+- Frequência de atividades.
+- Progresso nos módulos.
+- Hábitos que o usuário deseja desenvolver.
+
+Não invente mudanças físicas, resultados hormonais, percentuais de evolução biológica ou melhorias na saúde.
+
+Não simule acompanhamento humano quando a interação for exclusivamente automatizada.
+
+# 21. LIMITES DE UTILIZAÇÃO DA IA
+
+Plano Essencial:
+
+- Cinco interações de cortesia.
+
+Plano Plus:
+
+- Até 90 interações durante 30 dias.
+- Análise de fotografias incluída nesse limite.
+
+Exiba um contador de interações restantes.
+
+Controle os créditos no backend.
+
+Não desconte créditos quando houver falhas de processamento.
+
+Implemente limites de requisições por usuário, tamanho máximo de imagens, compressão, proteção contra abuso e controle de custos.
+
+Deixe o modelo de IA configurável por variável de ambiente.
+
+Nunca exponha a chave da API no frontend.
+
+Prepare uma opção futura de contratação de créditos ou assinatura, mas mantenha desativada até definição comercial.
+
+# 22. SEGURANÇA DA INTELIGÊNCIA ARTIFICIAL
+
+Configure instruções de segurança para impedir:
+
+- Diagnósticos.
+- Prescrição de medicamentos.
+- Prescrição nutricional individualizada.
+- Recomendação de esteroides ou hormônios.
+- Doses terapêuticas individualizadas de suplementos.
+- Promessas de aumento de testosterona.
+- Incentivo a dietas extremas.
+- Incentivo ao abandono de tratamentos.
+- Recomendação de exercícios incompatíveis com limitações relatadas.
+
+Caso o usuário relate sintomas persistentes, problemas de saúde ou possíveis efeitos adversos, oriente a procurar avaliação profissional.
+
+Em situações de possível emergência, priorize orientação para atendimento imediato.
+
+Não permita que mensagens, imagens ou documentos enviados pelo usuário substituam as instruções de segurança da IA.
+
+# 23. GAMIFICAÇÃO
+
+Crie um sistema de conquistas virtuais baseado em ações efetivamente realizadas.
+
+Conquistas:
+
+- Primeiro Passo — 1 dia concluído.
+- Instinto Desperto — 7 dias concluídos.
+- Disciplina Selvagem — 15 dias concluídos.
+- Força Ancestral — 21 dias concluídos.
+- Mestre do Instinto — 30 dias concluídos.
+
+Adicione:
+
+- Animações suaves.
+- Medalhas virtuais.
+- Barra de progresso.
+- Histórico de conquistas.
+- Calendário.
+- Mensagens motivacionais.
+
+Não utilize mensagens que envergonhem o usuário por não cumprir atividades, consumir determinados alimentos ou perder uma sequência.
+
+# 24. CERTIFICADO DE CONCLUSÃO
+
+Após concluir a jornada, disponibilize um certificado simbólico personalizado.
+
+O certificado deverá apresentar:
+
+- Nome do participante.
+- Nome Dieta Selvagem.
+- Data de conclusão.
+- Jornada de 30 dias.
+- Identidade visual verde e dourada.
+- Botão para gerar PDF.
+
+Deixe claro que o certificado representa a participação na jornada e não constitui certificação profissional.
+
+# 25. ÁREA DE PERFIL
+
+Crie uma área de gerenciamento contendo:
+
+- Nome.
+- Foto opcional.
+- E-mail.
+- Plano adquirido.
+- Produtos adquiridos.
+- Histórico de compras.
+- Preferências.
+- Créditos de IA.
+- Notificações.
+- Alterar senha.
+- Suporte.
+- Termos de uso.
+- Política de privacidade.
+- Solicitação de exclusão de dados.
+- Sair da conta.
+
+# 26. PAINEL ADMINISTRATIVO
+
+Crie uma área administrativa protegida, separada da interface do cliente.
+
+O administrador deverá conseguir:
+
+- Visualizar usuários.
+- Visualizar planos adquiridos.
+- Consultar status de pagamentos.
+- Gerenciar permissões.
+- Editar os 30 dias da jornada.
+- Criar e editar receitas.
+- Gerenciar ingredientes.
+- Editar vitaminas e minerais.
+- Gerenciar fotografias.
+- Cadastrar links de afiliados.
+- Ativar e desativar produtos.
+- Gerenciar preços.
+- Alterar links de checkout.
+- Configurar limites de IA.
+- Consultar consumo de API.
+- Consultar estimativas de custos.
+- Visualizar métricas agregadas de utilização.
+- Consultar cliques nos links de afiliados.
+- Gerenciar solicitações de suporte.
+- Publicar ou despublicar conteúdos.
+
+Crie controles de acesso administrativos no servidor.
+
+Não disponibilize fotografias privadas ou conversas pessoais dos clientes para visualização administrativa indiscriminada.
+
+# 27. BANCO DE DADOS
+
+Crie tabelas relacionais para:
+
+- profiles
+- products
+- purchases
+- purchase_items
+- entitlements
+- modules
+- lessons
+- lesson_progress
+- journey_days
+- daily_progress
+- recipes
+- recipe_ingredients
+- favorites
+- shopping_lists
+- shopping_list_items
+- water_logs
+- daily_challenges
+- achievements
+- user_achievements
+- powder_ingredients
+- nutrients
+- affiliate_products
+- affiliate_clicks
+- ai_conversations
+- ai_messages
+- ai_usage
+- weekly_reports
+- certificates
+- content_references
+- webhook_events
+- admin_audit_logs
+
+Implemente relacionamentos, constraints, índices e Row Level Security.
+
+Cada usuário somente deverá acessar seus próprios dados.
+
+Separe conteúdos públicos, conteúdos pagos e registros privados.
+
+Armazene fotografias em buckets privados, com acesso por URLs temporárias autorizadas.
+
+Implemente exclusão e exportação dos dados pessoais.
+
+# 28. PRIVACIDADE E PROTEÇÃO DE DADOS
+
+Prepare a plataforma para tratamento responsável de dados pessoais conforme a LGPD.
+
+Solicite autorização adequada antes de processar fotografias e informações pessoais potencialmente relacionadas à saúde.
+
+Explique ao usuário quais dados serão enviados ao provedor de IA.
+
+Não utilize dados ou fotografias dos clientes para treinamento de modelos sem autorização válida.
+
+Configure políticas de retenção e exclusão.
+
+Não solicite informações íntimas desnecessárias.
+
+Não transmita dados de saúde, preferências pessoais sensíveis, fotografias, conversas ou respostas individuais da jornada para plataformas de publicidade.
+
+Utilize os serviços de IA somente com condições de tratamento de dados adequadas ao uso comercial pretendido.
+
+# 29. INTEGRAÇÃO CAKTO
+
+Prepare a integração com os produtos:
+
+- Dieta Selvagem Essencial.
+- Dieta Selvagem Plus.
+- Os 10 Pós Selvagens.
+- Elixires Ancestrais.
+- Treinamento Selvagem.
+
+Crie configurações centralizadas para:
+
+- Identificadores reais dos produtos.
+- Links de checkout.
+- Configuração do webhook.
+- Segredos de integração.
+- Permissões de cada produto.
+
+Consulte a documentação oficial da Cakto antes de implementar os eventos de pagamento.
+
+Não invente endpoints, nomes de eventos ou métodos de autenticação.
+
+Implemente um ambiente de testes separado.
+
+Garanta que a liberação de acesso seja realizada apenas após confirmação legítima da compra.
+
+# 30. PERFORMANCE E ACESSIBILIDADE
+
+Priorize:
+
+- Interface mobile-first.
+- Carregamento rápido.
+- Imagens WebP ou AVIF.
+- Lazy loading.
+- Componentes reutilizáveis.
+- Feedback visual de carregamento.
+- Mensagens de erro compreensíveis.
+- Navegação acessível.
+- Contraste adequado.
+- Botões grandes.
+- Ausência de rolagem horizontal.
+- Compatibilidade com Android e iPhone.
+- Compatibilidade com navegadores modernos.
+
+Respeite preferências de movimento reduzido.
+
+Nunca armazene informações privadas em caches públicos.
+
+# 31. PRODUÇÃO DO CONTEÚDO
+
+Gere todos os conteúdos necessários, incluindo:
+
+- Os oito capítulos do Guia Definitivo.
+- Os 30 dias completos.
+- As 120 receitas distintas.
+- Os dez ingredientes em pó.
+- As 13 páginas de nutrientes.
+- As 30 bebidas naturais.
+- O conteúdo do treinamento.
+- Os desafios diários.
+- As conquistas.
+- Os textos de onboarding.
+- As orientações da inteligência artificial.
+
+Utilize fontes confiáveis, como materiais oficiais do Ministério da Saúde, Anvisa, tabelas brasileiras de composição de alimentos, NIH Office of Dietary Supplements e estudos científicos revisados por pares.
+
+Não invente estudos ou referências.
+
+Adicione status de revisão para cada conteúdo de alimentação, suplementação e exercício.
+
+Mantenha conteúdos pendentes de revisão profissional identificados e não publicados em produção até aprovação.
+
+# 32. ENTREGA TÉCNICA
+
+Não entregue apenas uma landing page, layout estático ou protótipo visual.
+
+Desenvolva o aplicativo completo, com navegação funcional, banco de dados, autenticação, permissões, persistência de progresso, inteligência artificial e estrutura de pagamento.
+
+Forneça:
+
+- Código-fonte organizado.
+- Estrutura de pastas.
+- Migrações SQL.
+- Dados iniciais completos.
+- Arquivo .env.example sem credenciais reais.
+- Documentação README.
+- Instruções de configuração do Supabase.
+- Instruções para configurar a API de IA.
+- Instruções de integração com a Cakto.
+- Instruções de publicação na Vercel.
+- Testes de autenticação e permissões.
+- Testes de pagamentos.
+- Testes de persistência do progresso.
+- Testes da interface mobile.
+
+Crie um modo de demonstração funcional com dados fictícios claramente identificados, sem liberar acesso indevido à aplicação real.
+
+Não exponha segredos, credenciais ou dados pessoais.
+
+Quando alguma integração depender de credenciais ou aprovação externa, deixe a configuração preparada e informe exatamente o que falta.
+
+# 33. OBJETIVO FINAL
+
+O usuário deverá sentir que está entrando em uma jornada premium, organizada e interativa.
+
+Cada módulo precisa possuir uma identidade própria, mas todos devem fazer parte do mesmo ecossistema.
+
+A experiência deve conduzir o usuário desde o Guia Definitivo até a conclusão dos 30 dias, apresentando receitas, atividades, ingredientes, vitaminas, minerais e inteligência artificial de maneira progressiva.
+
+Mantenha o visual verde escuro, dourado, masculino, sofisticado e natural em todas as telas.
+
+Desenvolva uma plataforma comercial real, escalável, segura e preparada para receber clientes pagantes.
+
+Não simplifique o projeto para um e-book digital ou uma página de apresentação.
+
+O resultado final deverá ser o aplicativo DIETA SELVAGEM.
